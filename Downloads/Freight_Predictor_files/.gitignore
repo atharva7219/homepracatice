@@ -1,0 +1,11 @@
+.venv/
+appenv/
+__pycache__/
+build/
+dist/
+publish/
+*.spec
+.env
+Freight.cmd
+mlflow.db
+mlruns/
